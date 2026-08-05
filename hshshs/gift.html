@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My Gifts For You ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+
+body{
+
+background:linear-gradient(135deg,#ffafbd,#ffc3a0);
+
+min-height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+overflow:auto;
+
+}
+
+
+.container{
+
+text-align:center;
+
+}
+
+
+h1{
+
+color:white;
+
+margin-bottom:40px;
+
+font-size:42px;
+
+}
+
+
+.cards{
+
+display:flex;
+
+gap:25px;
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+}
+
+
+.card{
+
+width:180px;
+
+height:220px;
+
+background:white;
+
+border-radius:25px;
+
+cursor:pointer;
+
+transition:.35s;
+
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+}
+
+
+.card:hover{
+
+transform:translateY(-12px) scale(1.05);
+
+}
+
+
+.icon{
+
+font-size:70px;
+
+}
+
+
+.title{
+
+margin-top:20px;
+
+font-size:20px;
+
+font-weight:bold;
+
+}
+
+
+.popup{
+
+position:fixed;
+
+top:50%;
+
+left:50%;
+
+transform:translate(-50%,-50%);
+
+width:90%;
+
+max-width:650px;
+
+max-height:85vh;
+
+overflow-y:auto;
+
+background:white;
+
+padding:30px;
+
+border-radius:20px;
+
+display:none;
+
+text-align:center;
+
+box-shadow:0 20px 50px rgba(0,0,0,.3);
+
+z-index:999;
+
+}
+
+
+.popup img{
+
+width:220px;
+
+border-radius:15px;
+
+margin:20px 0;
+
+}
+
+
+.close{
+
+margin-top:20px;
+
+padding:12px 25px;
+
+border:none;
+
+background:#ff4d6d;
+
+color:white;
+
+border-radius:30px;
+
+cursor:pointer;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<div class="container">
+
+<h1>Choose Your Gift ❤️</h1>
+
+
+<div class="cards">
+
+
+<div class="card" onclick="flowers()">
+
+<div class="icon">💐</div>
+
+<div class="title">
+Flowers
+</div>
+
+</div>
+
+
+
+<div class="card" onclick="letter()">
+
+<div class="icon">💌</div>
+
+<div class="title">
+Love Letter
+</div>
+
+</div>
+
+
+
+<div class="card" onclick="song()">
+
+<div class="icon">🧸</div>
+
+<div class="title">
+Song
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+
+
+<div class="popup" id="popup">
+
+
+<div id="content"></div>
+
+
+<button class="close" onclick="closePopup()">
+Close ❤️
+</button>
+
+
+</div>
+
+<<script>
+
+const popup=document.getElementById("popup");
+const content=document.getElementById("content");
+
+
+function flowers(){
+
+popup.style.display="block";
+
+content.innerHTML=`
+
+<h2 style="color:#ff4d6d;font-size:35px;">
+Our Memories 📸❤️
+</h2>
+
+<p style="margin:15px 0;color:#666;">
+Every photo reminds me of how lucky I am to have you. ❤️
+</p>
+
+
+<div class="gallery">
+
+
+<div class="top-pics">
+
+<img src="drew1.jpg">
+
+<img src="drew2.jpg">
+
+</div>
+
+
+<div class="middle-pics">
+
+<img src="drew4.jpg">
+
+<img src="drew5.jpg">
+
+</div>
+
+
+<img class="drew3" src="drew3.jpg">
+
+
+</div>
+
+
+`;
+
+}
+
+
+function letter(){
+
+popup.style.display="block";
+
+content.innerHTML=`
+
+<h2>My Love Letter 💌</h2>
+
+<p style="margin-top:15px;line-height:1.8">
+
+
+Happy Monthsary, Bal ❤️<br><br>
+
+
+I just want to say thank you for being one of the people who makes my life feel a little lighter. 
+I know I don't always show everything I'm feeling, and sometimes I keep things inside because I don't want people to see me as weak. 
+But with you, I feel like I can slowly open up and be honest about the things I've been carrying.<br><br>
+
+
+You've seen parts of me that not everyone gets to see. 
+The moments where I'm tired, confused, scared about the future, and the times when I feel like I'm not doing enough. 
+There are days where life feels really heavy, but having someone like you beside me reminds me that I still have something to fight for.<br><br>
+
+
+I know my life isn't perfect. I still have struggles, problems, and things I am trying to fix about myself. 
+Sometimes I worry that I won't be enough or that I can't give you everything you deserve, but I want you to know that my love for you is real. 
+I may not have everything figured out yet, but I am trying my best to become someone I can be proud of.<br><br>
+
+
+Thank you for staying with me, for listening to me, and for understanding me even when I don't know how to explain what I feel. 
+You became someone who makes my days better, and I'm grateful that I got the chance to love you.<br><br>
+
+
+No matter what happens, I hope you always remember that you are special to me. 
+I will keep supporting you, loving you, and doing my best for us. ❤️<br><br>
+
+
+I love you, Bal. Happy Monthsary ❤️
+
+
+</p>
+
+`;
+
+}
+
+function song(){
+
+popup.style.display="block";
+
+content.innerHTML=`
+
+<h2 style="color:#ff4d6d;font-size:35px;">
+Our Song 🧸❤️
+</h2>
+
+<p style="margin:15px 0;color:#666;">
+A song that reminds me of us ❤️
+</p>
+
+
+<img src="libu.jpg">
+
+
+<br><br>
+
+
+<audio controls autoplay>
+
+<source src="lol.mp3" type="audio/mp3">
+
+Your browser does not support audio.
+
+</audio>
+
+
+`;
+
+}
+function closePopup(){
+
+popup.style.display="none";
+
+}
+
+
+</script>
+
+
+</body>
+
+</html>
